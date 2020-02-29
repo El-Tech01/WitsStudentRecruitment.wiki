@@ -1,4 +1,4 @@
-####Product Overview
+#### Product Overview
 WitsLink is an exclusive wits student employment hub. It's a web application that will serve as a platform to advertise job vacancies as well as facilitate the application process for them.
 
 #### Product Function 
@@ -8,7 +8,7 @@ Afford HR a wider scope of candidates for all their job vacancies
 Make job recruitment for HR more efficient.
 
 #### User Classes
-The users for this product will be wits students and Wits Schools and Departments that wish to hire students
+The users for this product will be Wits students and Wits Schools and Departments that wish to hire students.
 
 
 
