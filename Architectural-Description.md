@@ -31,3 +31,6 @@ We will use the following coding languages and platforms:
 ***
 ![Imgur](https://i.imgur.com/4MZXDDV.jpg)
 
+### COMPONENT DIAGRAM
+![Component Diagram](https://user-images.githubusercontent.com/61312478/75615283-75c87380-5b4a-11ea-9045-7c3d712f4e17.jpg)
+
