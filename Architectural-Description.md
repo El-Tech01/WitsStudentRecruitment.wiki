@@ -10,22 +10,18 @@ WitsLink is an exclusive wits student employment hub. It's a web application tha
 #### User Classes
 The users for this product will be Wits students and Wits Schools and Departments that wish to hire students.
 
-***
-#### Environment
-All users have access to this platform any where with internet access- on or off campus.
+
+#### Use Environment
+All users can access this platform from anywhere with internet access- on or off campus.
 
 #### Coding Languages and Frameworks
 We will use the following coding languages and platforms:
-* PHP7.3 - For allowing our front end to interact with our database.
-* HTML5 -Creation of the basic structure of our web pages and Navigation through pages
+* PHP7.3 - For allowing our front end code to interact with our database.
+* HTML5 -Creation of the basic structure of our web pages and navigation between pages.
 * CSS- Style and appearance of web pages
 * MYSQL 14.14 -Database hosting and management
 * JavaScript - used to enhance HTML pages and make them more dynamic and interactive
-* Ajax - asynchronously updating web pages by exchanging small amounts of data with the server behind the scenes. Help make our web pages sleemless.
+* Ajax - asynchronously updating web pages by exchanging small amounts of data with the server behind the scenes.   Help make our web pages sleemless.
 *jest -A JavaScript testing framework to help us in Test Driven Development.
-
-
-
-
 
 
