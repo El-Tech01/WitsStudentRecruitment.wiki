@@ -15,11 +15,11 @@ The users for this product will be Wits students and Wits Schools and Department
 ### Viewpoints
 We have decided to use the viewpoint-based approach to requirements gathering as with this method we get to delve into the perspectives of all stakeholders of the application. The stakeholders are as follows:
 * Product Owner 
-* * The product owner wants a product that will actually draw both the students' and departments' attention through providing an application with an information page, wits integrated authentication and a page that effectively displays job vacancies.
+  * The product owner wants a product that will actually draw both the students' and departments' attention through providing an application with an information page, wits integrated authentication and a page that effectively displays job vacancies.
 * Students
-* * Students want a platform where they can search and fairly apply for on-campus jobs without the struggle of running around looking for vacancies. They also want to be able to track the progress of their application as well as to be notified should they not be selected.
+  * Students want a platform where they can search and fairly apply for on-campus jobs without the struggle of running around looking for vacancies. They also want to be able to track the progress of their application as well as to be notified should they not be selected.
 * Wits (main campus) schools and departments
-* * As much as schools and departments want a general online platform to advertise jobs for students, they also want a system where they can track how many application a job has.
+  * As much as schools and departments want a general online platform to advertise jobs for students, they also want a system where they can track how many application a job has.
 
 #### Use Environment
 All users can access this platform from anywhere with internet access- on or off campus.
