@@ -29,7 +29,7 @@ We will use the following coding languages and platforms:
 ## Architectural View Diagrams
 ### CASE VIEW
 ***
-![Imgur](https://i.imgur.com/4MZXDDV.jpg)
+![Imgur](https://i.imgur.com/315I9bn.jpg)
 
 ### COMPONENT DIAGRAM
 ***
