@@ -1,3 +1,5 @@
+##WITSLINK
+
 #### Product Overview
 WitsLink is an exclusive wits student employment hub. It's a web application that will serve as a platform to advertise job vacancies as well as facilitate the application process for them.
 
@@ -21,7 +23,8 @@ We will use the following coding languages and platforms:
 * CSS- Style and appearance of web pages
 * MYSQL 14.14 -Database hosting and management
 * JavaScript - used to enhance HTML pages and make them more dynamic and interactive
-* Ajax - asynchronously updating web pages by exchanging small amounts of data with the server behind the scenes.   Help make our web pages sleemless.
+* Ajax - asynchronously updating web pages by exchanging small amounts of data with the server behind the scenes.   Help make our web pages seamless.
 *jest -A JavaScript testing framework to help us in Test Driven Development.
+
 
 
