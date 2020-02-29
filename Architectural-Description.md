@@ -32,10 +32,13 @@ We will use the following coding languages and platforms:
 ![Imgur](https://i.imgur.com/4MZXDDV.jpg)
 
 ### COMPONENT DIAGRAM
+***
 ![Component Diagram](https://user-images.githubusercontent.com/61312478/75615283-75c87380-5b4a-11ea-9045-7c3d712f4e17.jpg)
 
 ###  DECOMPOSITION VIEW
+***
 ![Logical arch](https://user-images.githubusercontent.com/61312478/75615515-449d7280-5b4d-11ea-8e71-4a08f52c958b.jpg)
 
 ### CLASS DIAGRAM
+***
 ![Class Diagram](https://user-images.githubusercontent.com/61312478/75615550-abbb2700-5b4d-11ea-8e77-66672ce33197.jpg)
