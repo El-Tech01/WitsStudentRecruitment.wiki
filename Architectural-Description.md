@@ -11,10 +11,10 @@ WitsLink is an exclusive wits student employment hub. It's a web application tha
 The users for this product will be Wits students and Wits Schools and Departments that wish to hire students. _The system has no primary users._
 
 #### Viewpoints
-We have decided to do viewpoint-based requirements gathering for the development of this web application as getting the views all stakeholders is essential for the effectiveness of the application. The stakeholders include:
-* Students
+We have decided to do a viewpoint-based requirements gathering for the development of this web application as getting the views of all stakeholders is essential for the effectiveness of the application. Thus, the stakeholders are as follows:
+* Product Owner
 * The HR departments of the individual schools and departments
-* Product Owner.
+* Students.
 
 
 ***
