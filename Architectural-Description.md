@@ -26,5 +26,5 @@ We will use the following coding languages and platforms:
 * Ajax - asynchronously updating web pages by exchanging small amounts of data with the server behind the scenes.   Help make our web pages seamless.
 * jest -A JavaScript testing framework to help us in Test Driven Development.
 
-[Imgur](https://i.imgur.com/4MZXDDV.jpg)
+![Imgur](https://i.imgur.com/4MZXDDV.jpg)
 
