@@ -45,7 +45,7 @@ We will use the following coding languages and platforms:
 
 ###  DECOMPOSITION VIEW
 ***
-![Logical arch](https://user-images.githubusercontent.com/61312478/75615515-449d7280-5b4d-11ea-8e71-4a08f52c958b.jpg)
+![Untitled Diagram](https://user-images.githubusercontent.com/61312478/75628304-3ba9b100-5be0-11ea-8a4c-08085c90052b.jpg)
 
 ### CLASS DIAGRAM
 ***
