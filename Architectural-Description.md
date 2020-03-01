@@ -50,3 +50,7 @@ We will use the following coding languages and platforms:
 ### CLASS DIAGRAM
 ***
 ![Class Diagram](https://user-images.githubusercontent.com/61312478/75615550-abbb2700-5b4d-11ea-8e77-66672ce33197.jpg)
+
+### Object Diagram
+***
+![Object Diagram](https://user-images.githubusercontent.com/61312478/75632556-ebdde080-5c05-11ea-878b-9ce406bf2aea.jpg)
