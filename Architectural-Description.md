@@ -1,7 +1,7 @@
 ## WITSLINK
 
 #### Product Overview
-WitsLink is an exclusive wits student employment hub. It's a web application that will serve as a platform to advertise job vacancies as well as facilitate the application process for them.
+WitsLink is an exclusive Wits student employment hub. It's a web application that will serve as a platform to advertise job vacancies around campus as well as facilitate the application process for them. 
 
 #### Product Function 
 * Inform students of job opportunities on campus .
@@ -22,7 +22,7 @@ We have decided to use the viewpoint-based approach to requirements gathering as
   * As much as schools and departments want a general online platform to advertise jobs for students, they also want a system where they can track how many application a job has.
 
 #### Use Environment
-All users can access this platform from anywhere with internet access- on or off campus.
+All users can access this platform from anywhere with internet access - on or off campus.
 
 #### Coding Languages and Frameworks
 We will use the following coding languages and platforms:
