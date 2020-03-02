@@ -53,3 +53,7 @@ We will use the following coding languages and platforms:
 ### Object Diagram
 ***
 [[diagrams/Object Diagram.jpg]]
+
+### ACTIVITY VIEW
+***
+[[diagrams/ Activity Diagram.jpg]]
