@@ -56,3 +56,4 @@ We will use the following coding languages and platforms:
 
 ### ACTIVITY VIEW
 ***
+[[diagrams/ Activity Diagram.jpg]]
