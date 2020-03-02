@@ -41,7 +41,7 @@ We will use the following coding languages and platforms:
 
 ### COMPONENT DIAGRAM
 ***
-
+![Imgur](https://i.imgur.com/dypnwr2.jpg)
 
 ###  DECOMPOSITION VIEW
 ***
