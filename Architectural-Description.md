@@ -47,8 +47,6 @@ We will use the following coding languages and platforms:
 ***
 [[diagrams/Untitled Diagram.jpg]]
 
-_## LOGICAL VIEW DIAGRAMS_
-
 ### CLASS DIAGRAM
 ***
 ![classD](https://user-images.githubusercontent.com/61312478/80929519-f440cc00-8dac-11ea-8b85-d9190e077951.jpg)
