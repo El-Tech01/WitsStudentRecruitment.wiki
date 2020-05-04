@@ -65,7 +65,7 @@ We will use the following coding languages and platforms:
 ![AD](https://user-images.githubusercontent.com/61312478/80933750-3aa22500-8dc5-11ea-8d1f-c0d5c801e3aa.png)
 
 ## Sequence Diagram
-![SQD](https://user-images.githubusercontent.com/61312478/80963359-12d7af00-8e0f-11ea-89eb-c7ee6308cdd4.png)
+![SQD2](https://user-images.githubusercontent.com/61312478/80963531-6813c080-8e0f-11ea-9201-1b3de17c3eee.png)
 
 ### PHYSICAL VIEW
 ***
