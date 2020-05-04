@@ -35,9 +35,11 @@ We will use the following coding languages and platforms:
 * jest -A JavaScript testing framework to help us in Test Driven Development.
 
 ## Architectural View Diagrams
-### CASE VIEW
+### SCENARIOS
 ***
-[[diagrams/Use case diagram.jpg]]
+## Use Case Diagram for the current WitsLink System
+
+![UCD](https://user-images.githubusercontent.com/61312478/80959988-3814ef00-8e08-11ea-91d3-a4d3f8f26993.png)
 
 ### COMPONENT DIAGRAM
 ***
