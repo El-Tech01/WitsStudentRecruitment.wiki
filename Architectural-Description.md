@@ -53,6 +53,9 @@ We will use the following coding languages and platforms:
 
 ### STATE DIAGRAM
 ***
+State Diagram: Job View and Application
+![StudentSD](https://user-images.githubusercontent.com/61312478/80933653-f151d580-8dc4-11ea-9055-4b81c7bde794.png)
+***
 
 ### Object Diagram
 ***
