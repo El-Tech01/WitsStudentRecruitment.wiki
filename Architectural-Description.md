@@ -53,7 +53,6 @@ We will use the following coding languages and platforms:
 
 ### STATE DIAGRAM
 ***
-![StD](https://user-images.githubusercontent.com/61312478/80929502-ca87a500-8dac-11ea-8edf-c55f008bbe0a.png)
 
 ### Object Diagram
 ***
