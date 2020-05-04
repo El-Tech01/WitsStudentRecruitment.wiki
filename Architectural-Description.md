@@ -41,34 +41,39 @@ We will use the following coding languages and platforms:
 
 ![CurrentUCD](https://user-images.githubusercontent.com/61312478/80960787-d9e90b80-8e09-11ea-95f9-3587c8db3257.png)
 
-### COMPONENT DIAGRAM
+### DEVELOPMENT VIEW
 ***
+## Component Diagram
 ![Imgur](https://i.imgur.com/dypnwr2.jpg)
+
+### LOGICAL VIEW
+***
+## Class Diagram
+![classD](https://user-images.githubusercontent.com/61312478/80929519-f440cc00-8dac-11ea-8b85-d9190e077951.jpg)
+
+## State Diagram: Job View and Application
+
+![StudentSD](https://user-images.githubusercontent.com/61312478/80933653-f151d580-8dc4-11ea-9055-4b81c7bde794.png)
+
+## State Diagram: HR Login and Posting Jobs
+
+![HRStateD](https://user-images.githubusercontent.com/61312478/80933714-337b1700-8dc5-11ea-960e-bf493bc5d841.jpg)
+
+### PROCESS VIEW
+***
+## Activity Diagram
+![AD](https://user-images.githubusercontent.com/61312478/80933750-3aa22500-8dc5-11ea-8d1f-c0d5c801e3aa.png)
+
+### PHYSICAL VIEW
+***
+## Deployment Diagram
+
+![Imgur](https://i.imgur.com/dtIgNPp.jpg)
 
 ###  DECOMPOSITION VIEW
 ***
 [[diagrams/Untitled Diagram.jpg]]
 
-### CLASS DIAGRAM
-***
-![classD](https://user-images.githubusercontent.com/61312478/80929519-f440cc00-8dac-11ea-8b85-d9190e077951.jpg)
-
-### STATE DIAGRAM
-***
-**State Diagram: Job View and Application**
-
-![StudentSD](https://user-images.githubusercontent.com/61312478/80933653-f151d580-8dc4-11ea-9055-4b81c7bde794.png)
-***
-**State Diagram: HR Login and Posting Jobs**
-
-![HRStateD](https://user-images.githubusercontent.com/61312478/80933714-337b1700-8dc5-11ea-960e-bf493bc5d841.jpg)
 ### Object Diagram
 ***
 [[diagrams/Object Diagram.jpg]]
-
-### ACTIVITY VIEW
-***
-![AD](https://user-images.githubusercontent.com/61312478/80933750-3aa22500-8dc5-11ea-8d1f-c0d5c801e3aa.png)
-### Physical View
-***
-![Imgur](https://i.imgur.com/dtIgNPp.jpg)
