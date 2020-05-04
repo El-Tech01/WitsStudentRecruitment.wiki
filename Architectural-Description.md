@@ -60,7 +60,6 @@ We will use the following coding languages and platforms:
 
 ### ACTIVITY VIEW
 ***
-
 ### Physical View
 ***
 ![Imgur](https://i.imgur.com/dtIgNPp.jpg)
