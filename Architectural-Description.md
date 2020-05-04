@@ -49,6 +49,7 @@ We will use the following coding languages and platforms:
 
 ### CLASS DIAGRAM
 ***
+![StD](https://user-images.githubusercontent.com/61312478/80929502-ca87a500-8dac-11ea-8edf-c55f008bbe0a.png)
 ### STATE DIAGRAM
 ***
 ### Object Diagram
