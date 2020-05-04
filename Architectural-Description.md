@@ -56,13 +56,15 @@ We will use the following coding languages and platforms:
 State Diagram: Job View and Application
 ![StudentSD](https://user-images.githubusercontent.com/61312478/80933653-f151d580-8dc4-11ea-9055-4b81c7bde794.png)
 ***
-
+State Diagram: HR Login and Posting Jobs
+![HRStateD](https://user-images.githubusercontent.com/61312478/80933714-337b1700-8dc5-11ea-960e-bf493bc5d841.jpg)
 ### Object Diagram
 ***
 [[diagrams/Object Diagram.jpg]]
 
 ### ACTIVITY VIEW
 ***
+
 ### Physical View
 ***
 ![Imgur](https://i.imgur.com/dtIgNPp.jpg)
