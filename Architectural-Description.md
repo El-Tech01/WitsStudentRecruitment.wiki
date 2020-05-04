@@ -49,14 +49,14 @@ We will use the following coding languages and platforms:
 
 ### CLASS DIAGRAM
 ***
-[[diagrams/Class Diagram.jpg]]
+### STATE DIAGRAM
+***
 ### Object Diagram
 ***
 [[diagrams/Object Diagram.jpg]]
 
 ### ACTIVITY VIEW
 ***
-![Activity Diagram](https://user-images.githubusercontent.com/61312478/75677242-a49e3100-5c93-11ea-8c69-d5ec2438419b.jpg)
 
 ### Physical View
 ***
