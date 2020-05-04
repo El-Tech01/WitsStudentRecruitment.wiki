@@ -46,12 +46,14 @@ We will use the following coding languages and platforms:
 ###  DECOMPOSITION VIEW
 ***
 [[diagrams/Untitled Diagram.jpg]]
-
+##LOGICAL VIEW DIAGRAMS
 ### CLASS DIAGRAM
 ***
-![StD](https://user-images.githubusercontent.com/61312478/80929502-ca87a500-8dac-11ea-8edf-c55f008bbe0a.png)
+
 ### STATE DIAGRAM
 ***
+![StD](https://user-images.githubusercontent.com/61312478/80929502-ca87a500-8dac-11ea-8edf-c55f008bbe0a.png)
+
 ### Object Diagram
 ***
 [[diagrams/Object Diagram.jpg]]
