@@ -65,20 +65,13 @@ We will use the following coding languages and platforms:
 ![HRProcessAD](https://user-images.githubusercontent.com/61312478/82771572-c6472880-9e3c-11ea-97d5-9cb07cb1be7a.png)
 
 ***
+![StudentProcessAD](https://user-images.githubusercontent.com/61312478/82771567-c2b3a180-9e3c-11ea-979e-f2f0480793c9.png)
 
-## Sequence Diagram
-![SQD2](https://user-images.githubusercontent.com/61312478/80963531-6813c080-8e0f-11ea-9201-1b3de17c3eee.png)
+## Sequence Diagram:Student Registration
+
 
 ### PHYSICAL VIEW
 ***
 ## Deployment Diagram
 
 ![Imgur](https://i.imgur.com/dtIgNPp.jpg)
-
-###  DECOMPOSITION VIEW
-***
-[[diagrams/Untitled Diagram.jpg]]
-
-### Object Diagram
-***
-[[diagrams/Object Diagram.jpg]]
