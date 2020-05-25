@@ -49,7 +49,7 @@ We will use the following coding languages and platforms:
 ### LOGICAL VIEW
 ***
 ## Class Diagram
-![classD](https://user-images.githubusercontent.com/61312478/80929519-f440cc00-8dac-11ea-8b85-d9190e077951.jpg)
+![classDiagram](https://user-images.githubusercontent.com/61312478/82771539-b0d1fe80-9e3c-11ea-9084-942000df0572.png)
 
 ## State Diagram: Job View and Application
 
