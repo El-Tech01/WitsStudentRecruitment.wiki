@@ -61,8 +61,10 @@ We will use the following coding languages and platforms:
 
 ### PROCESS VIEW
 ***
-## Activity Diagram
-![AD](https://user-images.githubusercontent.com/61312478/80933750-3aa22500-8dc5-11ea-8d1f-c0d5c801e3aa.png)
+## Activity Diagrams
+![HRProcessAD](https://user-images.githubusercontent.com/61312478/82771572-c6472880-9e3c-11ea-97d5-9cb07cb1be7a.png)
+
+***
 
 ## Sequence Diagram
 ![SQD2](https://user-images.githubusercontent.com/61312478/80963531-6813c080-8e0f-11ea-9201-1b3de17c3eee.png)
