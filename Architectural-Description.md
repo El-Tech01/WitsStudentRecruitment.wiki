@@ -68,7 +68,7 @@ We will use the following coding languages and platforms:
 ![StudentProcessAD](https://user-images.githubusercontent.com/61312478/82771567-c2b3a180-9e3c-11ea-979e-f2f0480793c9.png)
 
 ## Sequence Diagram:Student Registration
-
+![RegistrationSD](https://user-images.githubusercontent.com/61312478/82771556-bd565700-9e3c-11ea-8e9b-4a880c6d5e0d.png)
 
 ### PHYSICAL VIEW
 ***
