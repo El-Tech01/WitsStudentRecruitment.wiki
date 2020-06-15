@@ -39,7 +39,7 @@ We will use the following coding languages and platforms:
 ***
 ## Use Case Diagram for the current WitsLink System
 
-![usecase](https://user-images.githubusercontent.com/61312478/82771531-a9aaf080-9e3c-11ea-9ea4-f628f1a1b28b.png)
+![FinalUCD](https://user-images.githubusercontent.com/61312478/84607595-6e856580-aeae-11ea-8bc8-c88fff0ff59b.png)
 
 ### DEVELOPMENT VIEW
 ***
