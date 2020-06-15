@@ -49,7 +49,7 @@ We will use the following coding languages and platforms:
 ### LOGICAL VIEW
 ***
 ## Class Diagram
-![FinalClassD](https://user-images.githubusercontent.com/61312478/84607599-7218ec80-aeae-11ea-9b19-8bdb98812350.png)
+![classDia](https://user-images.githubusercontent.com/61312478/84610396-bdd19300-aeba-11ea-87e7-0ca4dcf36c15.png)
 
 ### PROCESS VIEW
 ***
