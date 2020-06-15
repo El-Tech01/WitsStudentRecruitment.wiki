@@ -4,13 +4,13 @@
 WitsLink is an exclusive Wits student employment hub. It's a web application that will serve as a platform to advertise job vacancies around campus as well as facilitate the application process for them. 
 
 #### Product Function 
-* Inform students of job opportunities on campus .
+* Inform students of job opportunities on campus.
 * Aid communication between hiring departments and students.
 * Afford HR a wider scope of candidates for all their job vacancies.
 * Make job recruitment for HR more efficient.
 
 #### User Classes
-The users for this product will be Wits students and Wits Schools and Departments that wish to hire students. In this case the students, schools and departments are all primary actors.
+The users for this product will be Wits students and Wits Schools and Departments that wish to hire students. In this case the students, schools, and departments are all primary actors.
 
 ### Viewpoints
 We have decided to use the viewpoint-based approach to requirements gathering as with this method we get to delve into the perspectives of all stakeholders of the application. The stakeholders are as follows:
@@ -49,26 +49,18 @@ We will use the following coding languages and platforms:
 ### LOGICAL VIEW
 ***
 ## Class Diagram
-![classDiagram](https://user-images.githubusercontent.com/61312478/82771539-b0d1fe80-9e3c-11ea-9084-942000df0572.png)
-
-## State Diagram: Job View and Application
-
-![StudentSD](https://user-images.githubusercontent.com/61312478/80933653-f151d580-8dc4-11ea-9055-4b81c7bde794.png)
-
-## State Diagram: HR Login and Posting Jobs
-
-![HRStateD](https://user-images.githubusercontent.com/61312478/80933714-337b1700-8dc5-11ea-960e-bf493bc5d841.jpg)
+![FinalClassD](https://user-images.githubusercontent.com/61312478/84607599-7218ec80-aeae-11ea-9b19-8bdb98812350.png)
 
 ### PROCESS VIEW
 ***
 ## Activity Diagrams
-![HRProcessAD](https://user-images.githubusercontent.com/61312478/82771572-c6472880-9e3c-11ea-97d5-9cb07cb1be7a.png)
+![FinalStdAD](https://user-images.githubusercontent.com/61312478/84607602-76450a00-aeae-11ea-858a-f497427e5f97.png)
 
 ***
-![StudentProcessAD](https://user-images.githubusercontent.com/61312478/82771567-c2b3a180-9e3c-11ea-979e-f2f0480793c9.png)
+![FinalSAD](https://user-images.githubusercontent.com/61312478/84607607-7a712780-aeae-11ea-8676-2bad0b26cf23.png)
 
 ## Sequence Diagram:Student Registration
-![RegistrationSD](https://user-images.githubusercontent.com/61312478/82771556-bd565700-9e3c-11ea-8e9b-4a880c6d5e0d.png)
+![regSD](https://user-images.githubusercontent.com/61312478/84607613-8361f900-aeae-11ea-95ae-99fc25dc92d7.png)
 
 ### PHYSICAL VIEW
 ***
